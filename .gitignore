@@ -1,0 +1,7 @@
+/target
+/.mvn/wrapper/*.jar
+.idea/
+
+# Ignorar todas las simulaciones excepto Semana6
+/src/test/java/example/*.java
+!/src/test/java/example/Semana6.java
